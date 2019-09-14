@@ -25,4 +25,4 @@ To run all tests
 * 30 == warning
 * 40 == critical
 * 50 == error
-* Example: self.log.log(20, "info level log")
+* Example: ``` self.log.log(20, "info level log") ```
