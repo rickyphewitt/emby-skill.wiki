@@ -19,3 +19,10 @@ To run all tests
 * add submodule ``` git add emby ```
 * commit or ammend existing commit
 * push to forked repo/branch ``` git push origin localbranchname ```
+
+## MyCroft Logging Levels
+* 20 == info
+* 30 == warning
+* 40 == critical
+* 50 == error
+* Example: self.log.log(20, "info level log)
